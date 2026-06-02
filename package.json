@@ -1,0 +1,13 @@
+{
+  "name": "jean-knowledge-base",
+  "version": "1.0.0",
+  "description": "模仿Andrej Karpathy，基于前端/产品/AI工具方向，做一套可以“自生长”的知识库。 # 目标",
+  "main": "index.js",
+  "scripts": {
+    "daily-kb-review": "bash _scripts/daily-kb-review.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
